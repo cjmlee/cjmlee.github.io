@@ -1,0 +1,12 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 280" width="200" height="280">
+  <rect width="200" height="280" fill="#F5F5F0"/>
+  <rect x="0" y="0" width="200" height="60" fill="#1B3A6B"/>
+  <text x="100" y="23" font-family="Arial, sans-serif" font-size="10" fill="#C8A84B" text-anchor="middle">ACS PUBLICATIONS</text>
+  <text x="100" y="46" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">Macromolecules</text>
+  <line x1="20" y1="70" x2="180" y2="70" stroke="#C8A84B" stroke-width="2"/>
+  <text x="100" y="120" font-family="Arial, sans-serif" font-size="11" fill="#1B3A6B" text-anchor="middle">Polymer Chemistry</text>
+  <text x="100" y="138" font-family="Arial, sans-serif" font-size="11" fill="#1B3A6B" text-anchor="middle">and Physics</text>
+  <rect x="60" y="158" width="80" height="3" rx="1.5" fill="#C8A84B"/>
+  <text x="100" y="210" font-family="Arial, sans-serif" font-size="11" fill="#1B3A6B" text-anchor="middle">pubs.acs.org/macro</text>
+  <text x="100" y="265" font-family="Arial, sans-serif" font-size="11" fill="#888" text-anchor="middle">2022 · Vol. 55</text>
+</svg>
