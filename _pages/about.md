@@ -5,7 +5,7 @@ permalink: /
 subtitle: Senior Research Fellow, National University of Singapore
 
 profile:
-  align: center
+  align: right
   image: MickLee_Head.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
