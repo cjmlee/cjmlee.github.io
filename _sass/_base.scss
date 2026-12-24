@@ -1026,3 +1026,35 @@ swiper-container {
 
 // Justified biography text
 .bio-text p { text-align: justify; }
+
+// Software tools list
+.software-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.software-item {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--global-divider-color);
+  transition: box-shadow 0.2s;
+
+  &:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.10); }
+
+  .software-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 14px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+
+  .software-info {
+    p { margin: 0.2rem 0 0; font-size: 0.9rem; color: var(--global-text-color-light); }
+  }
+}
